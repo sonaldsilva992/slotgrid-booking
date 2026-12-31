@@ -59,3 +59,11 @@ npm run test:integration   # Concurrency (10 parallel -> 1 winner), RBAC, holds,
 - `database/seeds/` — Standalone SQL seed data
 - `backend/` — Express API, raw SQL services, migration/seed scripts, Vitest tests
 - `frontend/` — React + Vite + Tailwind CSS UI
+
+
+#Sample Output
+<img width="1024" height="640" alt="1-admin-reports" src="https://github.com/user-attachments/assets/2a39b9cb-3737-4cd2-a146-1a3e4ec63afe" />
+
+<img width="1024" height="640" alt="2-bookings" src="https://github.com/user-attachments/assets/935cde65-e34d-4c99-b545-93c29e016faf" />
+<img width="1024" height="640" alt="3-booking-hold" src="https://github.com/user-attachments/assets/387e7e0f-473c-4f9e-98a8-f05c9e0b7df4" />
+
